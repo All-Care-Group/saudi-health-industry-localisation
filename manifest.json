@@ -1,0 +1,802 @@
+[
+  {
+    "week": 1,
+    "publish_at": "2027-01-04T08:51:00+03:00",
+    "source": "scheduled/week_001.html",
+    "destination": "weekly/2027-01-04-sfda-registration-planning-notes-schedules-published-at-the-start-of-2027.html",
+    "title": "SFDA registration planning notes (schedules published at the start of 2027)",
+    "sha256": "1b9aaccfa2f7e2bc81a72463e7f75965d8323e9a56a5abad71baf6cfa4011587"
+  },
+  {
+    "week": 2,
+    "publish_at": "2027-01-11T07:34:00+03:00",
+    "source": "scheduled/week_002.html",
+    "destination": "weekly/2027-01-11-note-reading-saudi-manufacturing-licensing-scope-for-capacity-planning.html",
+    "title": "Note: Reading Saudi manufacturing licensing scope for capacity planning",
+    "sha256": "52df51f60c91bf89b323ba2bd92dd507aa8a8fe05826668ee945b27eacb488ee"
+  },
+  {
+    "week": 3,
+    "publish_at": "2027-01-18T08:46:00+03:00",
+    "source": "scheduled/week_003.html",
+    "destination": "weekly/2027-01-18-internal-tracker-for-sfda-publications-early-2027-operational-pattern.html",
+    "title": "Internal tracker for SFDA publications (early 2027 operational pattern)",
+    "sha256": "73bfca3b2d7254d2244c106d6960917827c97cf36d5ca8b2fdf451a5394d88db"
+  },
+  {
+    "week": 4,
+    "publish_at": "2027-01-25T08:17:00+03:00",
+    "source": "scheduled/week_004.html",
+    "destination": "weekly/2027-01-25-saudi-arabia-notes-on-reconciling-published-market-size-estimates-pharma-and-medical-devic.html",
+    "title": "Saudi Arabia: Notes on reconciling published market size estimates (pharma and medical devices)",
+    "sha256": "f6236e0236e870fbb16c9a2e6213f5e8f615cde876cdbd8dc5607ab87c2e43c0"
+  },
+  {
+    "week": 5,
+    "publish_at": "2027-02-01T07:53:00+03:00",
+    "source": "scheduled/week_005.html",
+    "destination": "weekly/2027-02-01-import-to-local-gap-mapping-in-saudi-arabia-start-of-2027-feasibility-checks-for-medicines.html",
+    "title": "Import-to-local gap mapping in Saudi Arabia (start of 2027): feasibility checks for medicines and devices",
+    "sha256": "2eb8f6b646f246a8102cb313471a85fdc6425eb9839a396957d6a34a69dbdd05"
+  },
+  {
+    "week": 6,
+    "publish_at": "2027-02-08T08:12:00+03:00",
+    "source": "scheduled/week_006.html",
+    "destination": "weekly/2027-02-08-misa-registration-notes-for-foreign-healthcare-entrants-start-of-2027.html",
+    "title": "MISA registration notes for foreign healthcare entrants (start of 2027)",
+    "sha256": "df483a8ceb710170f695c296bafd8f977d37d425b2003fc07c3cc1786181bdc3"
+  },
+  {
+    "week": 7,
+    "publish_at": "2027-02-15T08:22:00+03:00",
+    "source": "scheduled/week_007.html",
+    "destination": "weekly/2027-02-15-sfda-clinical-trial-sequencing-in-saudi-arabia-start-of-2027-reference.html",
+    "title": "SFDA clinical trial sequencing in Saudi Arabia (start-of-2027 reference)",
+    "sha256": "f92b8fe1e9dc631996e64bf31f4176d94dc3e5199cd6d4952b93db93d7777ccc"
+  },
+  {
+    "week": 8,
+    "publish_at": "2027-02-22T08:57:00+03:00",
+    "source": "scheduled/week_008.html",
+    "destination": "weekly/2027-02-22-conference-programme-entries-saudi-arabia-review-points-used-in-early-2027.html",
+    "title": "Conference programme entries (Saudi Arabia): review points used in early 2027",
+    "sha256": "10c537631aaff403daf8a34962d78f88546a9055414aae0b4c04aff0f201aeef"
+  },
+  {
+    "week": 9,
+    "publish_at": "2027-03-01T07:33:00+03:00",
+    "source": "scheduled/week_009.html",
+    "destination": "weekly/2027-03-01-saudi-arabia-payer-mix-and-procurement-pathways-start-of-2027-reference.html",
+    "title": "Saudi Arabia payer mix and procurement pathways (start-of-2027 reference)",
+    "sha256": "49c849edbfea0a212bd52a53192de6a10e66d13c35dff65f97363651881b6776"
+  },
+  {
+    "week": 10,
+    "publish_at": "2027-03-08T08:58:00+03:00",
+    "source": "scheduled/week_010.html",
+    "destination": "weekly/2027-03-08-rdi-funding-and-co-research-pathways-saudi-arabia-start-of-2027-listings.html",
+    "title": "RDI funding and co‑research pathways (Saudi Arabia, start of 2027 listings)",
+    "sha256": "56788196f6e86b8bebc48fe0732af50c4c3a9562bc0d42fe96bcd6f432510e87"
+  },
+  {
+    "week": 11,
+    "publish_at": "2027-03-15T07:02:00+03:00",
+    "source": "scheduled/week_011.html",
+    "destination": "weekly/2027-03-15-reference-note-industrial-incentives-and-financing-alignment-for-healthcare-manufacturing.html",
+    "title": "Reference note: industrial incentives and financing alignment for healthcare manufacturing (Saudi Arabia)",
+    "sha256": "dfb3122d8ab1bbd736ee9dc66d102b9425b1213a6fe8f4698ae0585cc00e0f99"
+  },
+  {
+    "week": 12,
+    "publish_at": "2027-03-22T08:47:00+03:00",
+    "source": "scheduled/week_012.html",
+    "destination": "weekly/2027-03-22-import-documentation-coherence-for-medical-products-saudi-arabia-sfda-path-saber-pack-cold.html",
+    "title": "Import documentation coherence for medical products (Saudi Arabia): SFDA path, SABER pack, cold chain notes",
+    "sha256": "9e721ed97ac7b092fdb8fd0820d98078552de4a85239143b7a4b9270ec6e6fc1"
+  },
+  {
+    "week": 13,
+    "publish_at": "2027-03-29T07:37:00+03:00",
+    "source": "scheduled/week_013.html",
+    "destination": "weekly/2027-03-29-sfda-marketing-authorisation-holder-start-of-2027-framework-roles-and-common-models.html",
+    "title": "SFDA marketing authorisation holder (start of 2027 framework): roles and common models",
+    "sha256": "fe86a6b987aba61e7a79812ff0432e9530e5f50d27a3aa1b572950851080d27e"
+  },
+  {
+    "week": 14,
+    "publish_at": "2027-04-05T08:02:00+03:00",
+    "source": "scheduled/week_014.html",
+    "destination": "weekly/2027-04-05-procurement-route-reference-early-2027-nupco-unified-procurement-etimad-tender-signals-and.html",
+    "title": "Procurement route reference (early 2027): NUPCO unified procurement, Etimad tender signals, and alternative channels",
+    "sha256": "5dae45c7e7f957caa0708c6650a432d0e263414bca4cfd0ab3efd6cd905916ce"
+  },
+  {
+    "week": 15,
+    "publish_at": "2027-04-12T08:42:00+03:00",
+    "source": "scheduled/week_015.html",
+    "destination": "weekly/2027-04-12-note-local-content-mandatory-lists-for-government-healthcare-procurement-saudi-arabia.html",
+    "title": "Note: Local content mandatory lists for government healthcare procurement (Saudi Arabia)",
+    "sha256": "9ff6351ab701b39e9819d91b0e0f148e2ab3dadfc49d75071214d4972a7f2203"
+  },
+  {
+    "week": 16,
+    "publish_at": "2027-04-19T08:28:00+03:00",
+    "source": "scheduled/week_016.html",
+    "destination": "weekly/2027-04-19-misa-registration-start-of-2027-requirements-checklist-notes-for-saudi-healthcare-market-e.html",
+    "title": "MISA registration (start of 2027 requirements): checklist notes for Saudi healthcare market entry",
+    "sha256": "9e9cf60fe9e7be14838963313a5363c13648c23e0131141e0f725afc8282a662"
+  },
+  {
+    "week": 17,
+    "publish_at": "2027-04-26T07:43:00+03:00",
+    "source": "scheduled/week_017.html",
+    "destination": "weekly/2027-04-26-etimad-saudi-government-tenders-publication-bidder-setup-and-controlled-communications.html",
+    "title": "Etimad (Saudi government tenders): publication, bidder setup, and controlled communications",
+    "sha256": "828700d40c6305b39d7efa5072e6b24cb5f6dbd9b088e66c0c483642af269aa0"
+  },
+  {
+    "week": 18,
+    "publish_at": "2027-05-03T07:13:00+03:00",
+    "source": "scheduled/week_018.html",
+    "destination": "weekly/2027-05-03-notes-on-saudi-healthcare-technology-partnerships-from-mou-to-licensable-structure-start-o.html",
+    "title": "Notes on Saudi healthcare technology partnerships: from MoU to licensable structure (start of 2027 framing)",
+    "sha256": "495e53313014a84c302338a2cd3fb94e049062407c66ad0422b0378989aed22f"
+  },
+  {
+    "week": 19,
+    "publish_at": "2027-05-10T08:36:00+03:00",
+    "source": "scheduled/week_019.html",
+    "destination": "weekly/2027-05-10-saudi-arabia-home-healthcare-moh-operational-points-commonly-documented.html",
+    "title": "Saudi Arabia home healthcare (MOH): operational points commonly documented",
+    "sha256": "0ea2eba146dfef18439837ef7e8374a90c233785a9d8b62caa504c49b9d0ae9d"
+  },
+  {
+    "week": 20,
+    "publish_at": "2027-05-17T07:06:00+03:00",
+    "source": "scheduled/week_020.html",
+    "destination": "weekly/2027-05-17-reference-note-operating-government-and-institutional-healthcare-facilities-saudi-arabia.html",
+    "title": "Reference note: operating government and institutional healthcare facilities (Saudi Arabia)",
+    "sha256": "87142da1b4b69b2229aa203e2e5abddaaba2853ad86cbd33c9217bd2c6777e97"
+  },
+  {
+    "week": 21,
+    "publish_at": "2027-05-24T08:31:00+03:00",
+    "source": "scheduled/week_021.html",
+    "destination": "weekly/2027-05-24-note-medical-manufacturing-site-selection-and-industrial-licensing-in-saudi-arabia-start-o.html",
+    "title": "Note: medical manufacturing site selection and industrial licensing in Saudi Arabia (start of 2027 procedures)",
+    "sha256": "da7ee7cd2f8cf89a59a8cd1e6257576a300747b8f462b0283c1bb977e3b61cf5"
+  },
+  {
+    "week": 22,
+    "publish_at": "2027-05-31T07:58:00+03:00",
+    "source": "scheduled/week_022.html",
+    "destination": "weekly/2027-05-31-reference-note-early-2027-sfda-saber-and-customs-preparation-for-medical-product-shipments.html",
+    "title": "Reference note (early 2027): SFDA, SABER, and customs preparation for medical product shipments",
+    "sha256": "57aa5aa8073a0ae26c8f8046b86d08682e678e5a7e52e7a4fa0499d537f83e95"
+  },
+  {
+    "week": 23,
+    "publish_at": "2027-06-07T08:42:00+03:00",
+    "source": "scheduled/week_023.html",
+    "destination": "weekly/2027-06-07-reference-note-exhibitions-and-conferences-in-saudi-arabia-early-2027.html",
+    "title": "Reference note: exhibitions and conferences in Saudi Arabia (early 2027)",
+    "sha256": "30be10ced7db92b7cc405c6f81a91a12a71cd34417046076896bab235298339e"
+  },
+  {
+    "week": 24,
+    "publish_at": "2027-06-14T08:52:00+03:00",
+    "source": "scheduled/week_024.html",
+    "destination": "weekly/2027-06-14-saudi-arabia-sfda-samd-and-ai-enabled-medical-device-functions-documentation-points-start.html",
+    "title": "Saudi Arabia (SFDA): SaMD and AI-enabled medical device functions ,  documentation points (start of 2027)",
+    "sha256": "79b6e2a6122436652cbd21447e3b78edc354666d67d14ba59173e7ce5c21cff9"
+  },
+  {
+    "week": 25,
+    "publish_at": "2027-06-21T08:38:00+03:00",
+    "source": "scheduled/week_025.html",
+    "destination": "weekly/2027-06-21-note-fda-ce-evidence-as-supporting-documentation-in-sfda-medical-device-marketing-authoris.html",
+    "title": "Note: FDA/CE evidence as supporting documentation in SFDA medical device marketing authorisation (early 2027)",
+    "sha256": "fe3c04a894d92c9613ab2a3c101c5f068a899f06ae102569f11105dc0e6e6700"
+  },
+  {
+    "week": 26,
+    "publish_at": "2027-06-28T08:27:00+03:00",
+    "source": "scheduled/week_026.html",
+    "destination": "weekly/2027-06-28-nupco-unified-procurement-supplier-file-structure-early-2027-reference.html",
+    "title": "NUPCO unified procurement: supplier file structure (early 2027 reference)",
+    "sha256": "969ad3348b007000b664223e1a404ce09b764d3ebba55cd7d49c5de1440d62f9"
+  },
+  {
+    "week": 27,
+    "publish_at": "2027-07-05T08:01:00+03:00",
+    "source": "scheduled/week_027.html",
+    "destination": "weekly/2027-07-05-documentation-standards-for-domestic-evaluation-in-medical-procurement.html",
+    "title": "Documentation Standards for Domestic Evaluation in Medical Procurement",
+    "sha256": "cd63ee837e0d7e7d957bc04a339de6cbca31b5db6c80e68e2b0821c650a2e5c5"
+  },
+  {
+    "week": 28,
+    "publish_at": "2027-07-12T08:42:00+03:00",
+    "source": "scheduled/week_028.html",
+    "destination": "weekly/2027-07-12-operational-setup-and-regulatory-classification-mechanisms.html",
+    "title": "Operational Setup and Regulatory Classification Mechanisms",
+    "sha256": "10fd8fd443ddd50ecd320ebe0061160b5e0dc98084b51a315f950c23de6a1a46"
+  },
+  {
+    "week": 29,
+    "publish_at": "2027-07-19T07:49:00+03:00",
+    "source": "scheduled/week_029.html",
+    "destination": "weekly/2027-07-19-documentation-standards-for-public-healthcare-procurements.html",
+    "title": "Documentation Standards for Public Healthcare Procurements",
+    "sha256": "bd8c8597d00ead554a283546f1f100daa29177c668c5ae82625506caa4b4ce92"
+  },
+  {
+    "week": 30,
+    "publish_at": "2027-07-26T07:01:00+03:00",
+    "source": "scheduled/week_030.html",
+    "destination": "weekly/2027-07-26-documentation-and-readiness-criteria-for-localization-projects.html",
+    "title": "Documentation and Readiness Criteria for Localization Projects",
+    "sha256": "107e069d7dcc674d628c0b95daac9411bc35fc04f8e11c34725fb8bd5d6b0b10"
+  },
+  {
+    "week": 31,
+    "publish_at": "2027-08-02T08:16:00+03:00",
+    "source": "scheduled/week_031.html",
+    "destination": "weekly/2027-08-02-reference-parameters-for-domiciliary-medical-frameworks.html",
+    "title": "Reference Parameters for Domiciliary Medical Frameworks",
+    "sha256": "3842046ba3f24addfb6f46d3b86b28bf93cbe4493c6836b864c4ec5e72f272c8"
+  },
+  {
+    "week": 32,
+    "publish_at": "2027-08-09T08:27:00+03:00",
+    "source": "scheduled/week_032.html",
+    "destination": "weekly/2027-08-09-documentation-guide-for-integrated-healthcare-operations.html",
+    "title": "Documentation Guide for Integrated Healthcare Operations",
+    "sha256": "00dd748f0c35908a22768bde58b5c843068aca59b19dcb00a1e29479648f8e50"
+  },
+  {
+    "week": 33,
+    "publish_at": "2027-08-16T07:58:00+03:00",
+    "source": "scheduled/week_033.html",
+    "destination": "weekly/2027-08-16-documentation-guidelines-for-sfda-medical-device-localization.html",
+    "title": "Documentation Guidelines for SFDA Medical Device Localization",
+    "sha256": "deff3a2427f4cff0bc6db8e5c6609af4a2e5348eb04d5834d9746de434eab97a"
+  },
+  {
+    "week": 34,
+    "publish_at": "2027-08-23T08:47:00+03:00",
+    "source": "scheduled/week_034.html",
+    "destination": "weekly/2027-08-23-structural-considerations-for-pharmaceutical-logistics-and-handling.html",
+    "title": "Structural Considerations for Pharmaceutical Logistics and Handling",
+    "sha256": "9a5672c206957076ced47d94bd9860353e88a0e3a54c857b1a2d7129e8e6fa05"
+  },
+  {
+    "week": 35,
+    "publish_at": "2027-08-30T08:59:00+03:00",
+    "source": "scheduled/week_035.html",
+    "destination": "weekly/2027-08-30-documentation-standards-for-regulatory-symposiums.html",
+    "title": "Documentation Standards for Regulatory Symposiums",
+    "sha256": "ab82d37254c1a7379c3c5224e93e0c601bb5af4bde4bf27806c8c52821dacbe6"
+  },
+  {
+    "week": 36,
+    "publish_at": "2027-09-06T07:32:00+03:00",
+    "source": "scheduled/week_036.html",
+    "destination": "weekly/2027-09-06-documentation-standards-for-economic-evidence-in-pharmaceutical-filings.html",
+    "title": "Documentation Standards for Economic Evidence in Pharmaceutical Filings",
+    "sha256": "1d4a7bcc957f0d9e89eaa23af7cd4c7ea81b125720cedd4ee7a268d65428295c"
+  },
+  {
+    "week": 37,
+    "publish_at": "2027-09-13T08:16:00+03:00",
+    "source": "scheduled/week_037.html",
+    "destination": "weekly/2027-09-13-documentation-standards-for-pharmaceutical-registrations.html",
+    "title": "Documentation Standards for Pharmaceutical Registrations",
+    "sha256": "3376d85efc728042fa3136116e096bdda6e4b24e053b48ab7d20cec20d4d91e1"
+  },
+  {
+    "week": 38,
+    "publish_at": "2027-09-20T07:09:00+03:00",
+    "source": "scheduled/week_038.html",
+    "destination": "weekly/2027-09-20-administrative-parameters-for-medical-supply-arrangements.html",
+    "title": "Administrative Parameters for Medical Supply Arrangements",
+    "sha256": "1ee746de02cdd2cfc80ab4a5707872b21c5fcb8f54c2cccd26216b08054e3e30"
+  },
+  {
+    "week": 39,
+    "publish_at": "2027-09-27T08:38:00+03:00",
+    "source": "scheduled/week_039.html",
+    "destination": "weekly/2027-09-27-documentation-standards-for-regional-economic-participation.html",
+    "title": "Documentation Standards for Regional Economic Participation",
+    "sha256": "b651a2118152cb65aaaa08b35a50cdec5b0e3c68ad6e00175e9edbca81fc0c2d"
+  },
+  {
+    "week": 40,
+    "publish_at": "2027-10-04T07:54:00+03:00",
+    "source": "scheduled/week_040.html",
+    "destination": "weekly/2027-10-04-structural-considerations-for-healthcare-market-entry-in-saudi-arabia.html",
+    "title": "Structural Considerations for Healthcare Market Entry in Saudi Arabia",
+    "sha256": "6cbe68cfb866059f4d396b690998869aefb2b412fd8dd7099e58b710cc026b58"
+  },
+  {
+    "week": 41,
+    "publish_at": "2027-10-11T08:37:00+03:00",
+    "source": "scheduled/week_041.html",
+    "destination": "weekly/2027-10-11-documentation-on-financial-guarantees-in-saudi-healthcare-procurement.html",
+    "title": "Documentation on Financial Guarantees in Saudi Healthcare Procurement",
+    "sha256": "ffcd6f4b0e795442a0b52c4f1a5dc641e129b84f7aed7eab786dc64bebb5193d"
+  },
+  {
+    "week": 42,
+    "publish_at": "2027-10-18T08:26:00+03:00",
+    "source": "scheduled/week_042.html",
+    "destination": "weekly/2027-10-18-reference-guidelines-for-pharmaceutical-production-integration.html",
+    "title": "Reference Guidelines for Pharmaceutical Production Integration",
+    "sha256": "6cce6fe97002eaee26e0c556c902029b235d584f25ced00b06fec1c1dcf7f200"
+  },
+  {
+    "week": 43,
+    "publish_at": "2027-10-25T07:34:00+03:00",
+    "source": "scheduled/week_043.html",
+    "destination": "weekly/2027-10-25-documentation-on-distant-patient-tracking-frameworks.html",
+    "title": "Documentation on Distant Patient Tracking Frameworks",
+    "sha256": "3623d3520a1b7b06ea282b31e6b700e508a4b9450a862ac4e9e345e0f5b72c9a"
+  },
+  {
+    "week": 44,
+    "publish_at": "2027-11-01T07:47:00+03:00",
+    "source": "scheduled/week_044.html",
+    "destination": "weekly/2027-11-01-documentation-and-frameworks-for-institutional-healthcare-accreditation.html",
+    "title": "Documentation and Frameworks for Institutional Healthcare Accreditation",
+    "sha256": "417e8aba569e0f410eff465b52ef52344eabfec5008c18283ce70f197910d746"
+  },
+  {
+    "week": 45,
+    "publish_at": "2027-11-08T07:17:00+03:00",
+    "source": "scheduled/week_045.html",
+    "destination": "weekly/2027-11-08-documentation-on-regional-healthcare-production-capabilities.html",
+    "title": "Documentation on Regional Healthcare Production Capabilities",
+    "sha256": "1179330a246ae62356e4fbb79aa0226be772a66156ef3e5c5167e18a1e7ddd61"
+  },
+  {
+    "week": 46,
+    "publish_at": "2027-11-15T08:29:00+03:00",
+    "source": "scheduled/week_046.html",
+    "destination": "weekly/2027-11-15-standardized-parameters-for-logistics-and-representation-agreements.html",
+    "title": "Standardized Parameters for Logistics and Representation Agreements",
+    "sha256": "d3f3c212711a6fec2e86cecafa6d8befede26ec7a3c5b984c489b8c486594814"
+  },
+  {
+    "week": 47,
+    "publish_at": "2027-11-22T08:39:00+03:00",
+    "source": "scheduled/week_047.html",
+    "destination": "weekly/2027-11-22-pre-deployment-verification-framework-for-healthcare-products.html",
+    "title": "Pre-Deployment Verification Framework for Healthcare Products",
+    "sha256": "35ed08241da229189e16aefb8621fb5e8ce3f4dd5d857fef042116695ee68042"
+  },
+  {
+    "week": 48,
+    "publish_at": "2027-11-29T07:07:00+03:00",
+    "source": "scheduled/week_048.html",
+    "destination": "weekly/2027-11-29-documentation-standards-for-non-interventional-medical-insights.html",
+    "title": "Documentation Standards for Non-Interventional Medical Insights",
+    "sha256": "29043b656316edb1b18edfbb97d28948befba1b4bba3bede3b59ec4b494468bd"
+  },
+  {
+    "week": 49,
+    "publish_at": "2027-12-06T07:34:00+03:00",
+    "source": "scheduled/week_049.html",
+    "destination": "weekly/2027-12-06-lifecycle-maintenance-guidelines-for-pharmaceutical-registrations.html",
+    "title": "Lifecycle Maintenance Guidelines for Pharmaceutical Registrations",
+    "sha256": "b88527e7750c8037ccc49590f79b8d0d962f64d0bc4c76fd47d8c18546ce6349"
+  },
+  {
+    "week": 50,
+    "publish_at": "2027-12-13T08:29:00+03:00",
+    "source": "scheduled/week_050.html",
+    "destination": "weekly/2027-12-13-documentation-of-institutional-purchasing-responsibilities.html",
+    "title": "Documentation of Institutional Purchasing Responsibilities",
+    "sha256": "a2f23b541595e1f1909e2df79c00b146492f8cdcc2ad9ee6c730724549302758"
+  },
+  {
+    "week": 51,
+    "publish_at": "2027-12-20T08:52:00+03:00",
+    "source": "scheduled/week_051.html",
+    "destination": "weekly/2027-12-20-standard-procedures-for-manufacturing-certification-submissions.html",
+    "title": "Standard Procedures for Manufacturing Certification Submissions",
+    "sha256": "992755e5b5613c23fc438d0e01bae46587723fa2761404426d9c21e3eec7d320"
+  },
+  {
+    "week": 52,
+    "publish_at": "2027-12-27T07:54:00+03:00",
+    "source": "scheduled/week_052.html",
+    "destination": "weekly/2027-12-27-institutional-parameters-for-healthcare-integration.html",
+    "title": "Institutional Parameters for Healthcare Integration",
+    "sha256": "05b45cfcc215e72bbc31ff7656dbefe92b05d934433d5ac8cb34bb6d7c2d9200"
+  },
+  {
+    "week": 53,
+    "publish_at": "2028-01-03T08:12:00+03:00",
+    "source": "scheduled/week_053.html",
+    "destination": "weekly/2028-01-03-specifications-for-clinical-infrastructure-management-tenders.html",
+    "title": "Specifications for Clinical Infrastructure Management Tenders",
+    "sha256": "88e5eab0e5231de3b244b7a256f0d8396a628e51807aa9246740c7b2142b19b3"
+  },
+  {
+    "week": 54,
+    "publish_at": "2028-01-10T07:13:00+03:00",
+    "source": "scheduled/week_054.html",
+    "destination": "weekly/2028-01-10-documentation-framework-for-localised-contract-manufacturing.html",
+    "title": "Documentation Framework for Localised Contract Manufacturing",
+    "sha256": "a213b60e01b8a10f1bdd07774a10eee27d1feceb4db9910e886ea67d5783fdd5"
+  },
+  {
+    "week": 55,
+    "publish_at": "2028-01-17T07:01:00+03:00",
+    "source": "scheduled/week_055.html",
+    "destination": "weekly/2028-01-17-governance-parameters-for-residential-medical-services.html",
+    "title": "Governance Parameters for Residential Medical Services",
+    "sha256": "9ccc48f264bf6f579c95b0befa32f4e312772d2a334ffa39d157eee663c0d07f"
+  },
+  {
+    "week": 56,
+    "publish_at": "2028-01-24T08:56:00+03:00",
+    "source": "scheduled/week_056.html",
+    "destination": "weekly/2028-01-24-institutional-long-term-care-operations-in-saudi-arabia.html",
+    "title": "Institutional Long-Term Care Operations in Saudi Arabia",
+    "sha256": "a9638f67f62bdde148757949216f0cb7b89ff5457d60ac81434620aa24e134b6"
+  },
+  {
+    "week": 57,
+    "publish_at": "2028-01-31T08:11:00+03:00",
+    "source": "scheduled/week_057.html",
+    "destination": "weekly/2028-01-31-reference-protocol-for-healthcare-manufacturing-capitalization.html",
+    "title": "Reference Protocol for Healthcare Manufacturing Capitalization",
+    "sha256": "40eaec8d9cf8b51e2dc325c9c1db759c5a73446ff31209f8a183517d9bff2971"
+  },
+  {
+    "week": 58,
+    "publish_at": "2028-02-07T07:29:00+03:00",
+    "source": "scheduled/week_058.html",
+    "destination": "weekly/2028-02-07-regulatory-and-operational-parameters-for-medical-imports-in-saudi-arabia.html",
+    "title": "Regulatory and Operational Parameters for Medical Imports in Saudi Arabia",
+    "sha256": "bc0cbfce0022737596325532061bfbcb5c41892f86fa4d9b3d8cd59c4013f3f4"
+  },
+  {
+    "week": 59,
+    "publish_at": "2028-02-14T07:13:00+03:00",
+    "source": "scheduled/week_059.html",
+    "destination": "weekly/2028-02-14-documentation-standards-for-healthcare-valuation-metrics-in-saudi-arabia.html",
+    "title": "Documentation Standards for Healthcare Valuation Metrics in Saudi Arabia",
+    "sha256": "c11205bff6b992e53ec6daee88dfe893f97dcfdfabf9b46d763aa47f17c3ebcf"
+  },
+  {
+    "week": 60,
+    "publish_at": "2028-02-21T08:37:00+03:00",
+    "source": "scheduled/week_060.html",
+    "destination": "weekly/2028-02-21-documentation-and-operational-readiness-for-clinical-studies-in-saudi-arabia.html",
+    "title": "Documentation and Operational Readiness for Clinical Studies in Saudi Arabia",
+    "sha256": "8991b886341d6e61c0b5fbc710083a033718928fa3fe9ac3e22d08b8b9171bec"
+  },
+  {
+    "week": 61,
+    "publish_at": "2028-02-28T08:13:00+03:00",
+    "source": "scheduled/week_061.html",
+    "destination": "weekly/2028-02-28-documentation-structures-for-saudi-arabia-healthcare-approvals.html",
+    "title": "Documentation Structures for Saudi Arabia Healthcare Approvals",
+    "sha256": "6e03a8908f56751c2b1490dc7637ee603e42670333c9356fc4daab4457d732b7"
+  },
+  {
+    "week": 62,
+    "publish_at": "2028-03-06T07:34:00+03:00",
+    "source": "scheduled/week_062.html",
+    "destination": "weekly/2028-03-06-documentation-of-medical-supply-procurement-modalities.html",
+    "title": "Documentation of Medical Supply Procurement Modalities",
+    "sha256": "cf63858a1f64f9325b9f9da2f1663b565a973682a90e806012b9add0b697aedb"
+  },
+  {
+    "week": 63,
+    "publish_at": "2028-03-13T08:26:00+03:00",
+    "source": "scheduled/week_063.html",
+    "destination": "weekly/2028-03-13-documentation-note-industrial-integration-for-healthcare-supplies.html",
+    "title": "Documentation Note: Industrial Integration for Healthcare Supplies",
+    "sha256": "5fe1e61e3d8cbdb21fde5fadeff864f1765e0440e4b8164ca0cbd9b336e9c0bc"
+  },
+  {
+    "week": 64,
+    "publish_at": "2028-03-20T08:09:00+03:00",
+    "source": "scheduled/week_064.html",
+    "destination": "weekly/2028-03-20-documentation-of-administrative-mandates-for-medical-supply-in-saudi-arabia.html",
+    "title": "Documentation of Administrative Mandates for Medical Supply in Saudi Arabia",
+    "sha256": "ef87f637316dd757ec70998f56bcdbf6373d0e7d7c9551ae3dfaff3415b84560"
+  },
+  {
+    "week": 65,
+    "publish_at": "2028-03-27T08:48:00+03:00",
+    "source": "scheduled/week_065.html",
+    "destination": "weekly/2028-03-27-evaluation-stages-for-public-medical-tenders-in-saudi-arabia.html",
+    "title": "Evaluation Stages for Public Medical Tenders in Saudi Arabia",
+    "sha256": "3323bb0be50568dcd0b173384438f6ed6e513a1e1db1d127b0e2cd44dafbef4d"
+  },
+  {
+    "week": 66,
+    "publish_at": "2028-04-03T08:38:00+03:00",
+    "source": "scheduled/week_066.html",
+    "destination": "weekly/2028-04-03-documentation-of-biological-sciences-partnership-models.html",
+    "title": "Documentation of Biological Sciences Partnership Models",
+    "sha256": "38d62691cd80d302a6a9ed18f11fb9760d316dc37e7845532900a06bfc457fc0"
+  },
+  {
+    "week": 67,
+    "publish_at": "2028-04-10T07:02:00+03:00",
+    "source": "scheduled/week_067.html",
+    "destination": "weekly/2028-04-10-structural-frameworks-for-extramural-clinical-operations.html",
+    "title": "Structural Frameworks for Extramural Clinical Operations",
+    "sha256": "5339ad6f10ca50a13ccc9d50c438836d33490e841d9f2781b615feb888e7f055"
+  },
+  {
+    "week": 68,
+    "publish_at": "2028-04-17T08:18:00+03:00",
+    "source": "scheduled/week_068.html",
+    "destination": "weekly/2028-04-17-documentation-note-operational-structures-for-public-medical-centers.html",
+    "title": "Documentation Note: Operational Structures for Public Medical Centers",
+    "sha256": "3fa9f55afb338bcccd610af73dea1422f189bd8671ac870092530a56b1ac3d5e"
+  },
+  {
+    "week": 69,
+    "publish_at": "2028-04-24T07:02:00+03:00",
+    "source": "scheduled/week_069.html",
+    "destination": "weekly/2028-04-24-regulatory-integration-for-healthcare-manufacturing.html",
+    "title": "Regulatory Integration for Healthcare Manufacturing",
+    "sha256": "7c5e014ac3631967dd836334ccf78e1dd8d818a8bbdbd8ed6cdedcc2ed7a3213"
+  },
+  {
+    "week": 70,
+    "publish_at": "2028-05-01T08:56:00+03:00",
+    "source": "scheduled/week_070.html",
+    "destination": "weekly/2028-05-01-distribution-controls-for-sensitive-medical-products.html",
+    "title": "Distribution Controls for Sensitive Medical Products",
+    "sha256": "8ef3fd61d65ef44e50f569f01acd1ca44ff6fcb44877832b2c1ef47ad649d97f"
+  },
+  {
+    "week": 71,
+    "publish_at": "2028-05-08T08:24:00+03:00",
+    "source": "scheduled/week_071.html",
+    "destination": "weekly/2028-05-08-reference-guide-organising-institutional-meetings-at-saudi-healthcare-exhibitions.html",
+    "title": "Reference Guide: Organising Institutional Meetings at Saudi Healthcare Exhibitions",
+    "sha256": "ca733a8a326121ec8d5d7d8b382f65b99c5efe833ac79d63781208c0d2ce69e9"
+  },
+  {
+    "week": 72,
+    "publish_at": "2028-05-15T08:38:00+03:00",
+    "source": "scheduled/week_072.html",
+    "destination": "weekly/2028-05-15-organizational-architectures-for-pharmacovigilance-operations.html",
+    "title": "Organizational Architectures for Pharmacovigilance Operations",
+    "sha256": "68c6ca99891bd8db3c528a29cb31c263e4ea55fdc0c88aaff8737b49d95ebbd7"
+  },
+  {
+    "week": 73,
+    "publish_at": "2028-05-22T08:49:00+03:00",
+    "source": "scheduled/week_073.html",
+    "destination": "weekly/2028-05-22-documentation-on-sfda-registration-holdings-and-local-presence.html",
+    "title": "Documentation on SFDA Registration Holdings and Local Presence",
+    "sha256": "37c3bda542cca9f7e9bfdbde9b5c7f1f88cbe6d1a0ad6d196ae05791e5b8b681"
+  },
+  {
+    "week": 74,
+    "publish_at": "2028-05-29T08:36:00+03:00",
+    "source": "scheduled/week_074.html",
+    "destination": "weekly/2028-05-29-operational-compliance-in-saudi-medical-procurement.html",
+    "title": "Operational Compliance in Saudi Medical Procurement",
+    "sha256": "137a5e29e9eeebf5c3b6d3d6766e5de742a86760ee9b63b480b09dc51c8193a6"
+  },
+  {
+    "week": 75,
+    "publish_at": "2028-06-05T07:29:00+03:00",
+    "source": "scheduled/week_075.html",
+    "destination": "weekly/2028-06-05-methodologies-for-tracking-domestic-value-in-procurement.html",
+    "title": "Methodologies for Tracking Domestic Value in Procurement",
+    "sha256": "346628ee79fd98d15c6413f64c251c267f3265e2a7e9c94860c835d153b71387"
+  },
+  {
+    "week": 76,
+    "publish_at": "2028-06-12T08:34:00+03:00",
+    "source": "scheduled/week_076.html",
+    "destination": "weekly/2028-06-12-structural-options-for-foreign-medical-enterprises-and-documentation-requirements.html",
+    "title": "Structural Options for Foreign Medical Enterprises and Documentation Requirements",
+    "sha256": "d934b371f9fbe2fe0b669cfebdb2210f4340a21f8a34939dfdd726c50a9bf472"
+  },
+  {
+    "week": 77,
+    "publish_at": "2028-06-19T07:53:00+03:00",
+    "source": "scheduled/week_077.html",
+    "destination": "weekly/2028-06-19-administrative-specifications-for-public-sector-proposals.html",
+    "title": "Administrative Specifications for Public Sector Proposals",
+    "sha256": "7f2818c1ca47242edb0f0787b8a476d719829e7eaa290977b1a96e0e72295b71"
+  },
+  {
+    "week": 78,
+    "publish_at": "2028-06-26T07:34:00+03:00",
+    "source": "scheduled/week_078.html",
+    "destination": "weekly/2028-06-26-documentation-note-operating-saudi-medical-sites-for-mena-supply.html",
+    "title": "Documentation Note: Operating Saudi Medical Sites for MENA Supply",
+    "sha256": "fad7627b7e46bfae2af07bfa980307df32019f43650e817b909627ec35cc5114"
+  },
+  {
+    "week": 79,
+    "publish_at": "2028-07-03T07:53:00+03:00",
+    "source": "scheduled/week_079.html",
+    "destination": "weekly/2028-07-03-operational-frameworks-for-domestic-nursing-services-in-saudi-arabia.html",
+    "title": "Operational Frameworks for Domestic Nursing Services in Saudi Arabia",
+    "sha256": "ce8b7ffb7c179632f6c4bb1680155010b751b8c70e1f5ae2c56bf242fd95da53"
+  },
+  {
+    "week": 80,
+    "publish_at": "2028-07-10T08:28:00+03:00",
+    "source": "scheduled/week_080.html",
+    "destination": "weekly/2028-07-10-reference-parameters-for-hospital-operations-contracts.html",
+    "title": "Reference Parameters for Hospital Operations Contracts",
+    "sha256": "b7e0f34b138a214760f3d608877606ffcf2258013ce4b57999e1bf07e188e815"
+  },
+  {
+    "week": 81,
+    "publish_at": "2028-07-17T07:57:00+03:00",
+    "source": "scheduled/week_081.html",
+    "destination": "weekly/2028-07-17-medical-manufacturing-site-evaluation-parameters-in-saudi-arabia.html",
+    "title": "Medical Manufacturing Site Evaluation Parameters in Saudi Arabia",
+    "sha256": "2be92db2007c57a440f878f96cad30e6f9427674f0805456672161f39b5397e8"
+  },
+  {
+    "week": 82,
+    "publish_at": "2028-07-24T07:39:00+03:00",
+    "source": "scheduled/week_082.html",
+    "destination": "weekly/2028-07-24-operational-specifications-for-medical-product-distribution-in-saudi-arabia.html",
+    "title": "Operational Specifications for Medical Product Distribution in Saudi Arabia",
+    "sha256": "8c51607754392618dac18b147374afad9ab7300643980c7163fd28d5306f08e7"
+  },
+  {
+    "week": 83,
+    "publish_at": "2028-07-31T07:21:00+03:00",
+    "source": "scheduled/week_083.html",
+    "destination": "weekly/2028-07-31-documentation-of-healthcare-conference-assessment-strategies-in-saudi-arabia.html",
+    "title": "Documentation of Healthcare Conference Assessment Strategies in Saudi Arabia",
+    "sha256": "624b267a88987d5811780d93bb8dec223cb1710a521a57c2b88efcd521504c65"
+  },
+  {
+    "week": 84,
+    "publish_at": "2028-08-07T08:24:00+03:00",
+    "source": "scheduled/week_084.html",
+    "destination": "weekly/2028-08-07-documentation-standards-for-medical-device-clinical-evaluation-and-pmcf.html",
+    "title": "Documentation Standards for Medical Device Clinical Evaluation and PMCF",
+    "sha256": "dcb7db234f6037c7f41ec24264291c2c1d11a932f3a3a415107a64129ab8b615"
+  },
+  {
+    "week": 85,
+    "publish_at": "2028-08-14T07:53:00+03:00",
+    "source": "scheduled/week_085.html",
+    "destination": "weekly/2028-08-14-documentation-requirements-for-device-classifications.html",
+    "title": "Documentation Requirements for Device Classifications",
+    "sha256": "772488f83e3decb35809b79ee2bd1a73dc874fd92afe78fc80f292bbe04eac64"
+  },
+  {
+    "week": 86,
+    "publish_at": "2028-08-21T07:41:00+03:00",
+    "source": "scheduled/week_086.html",
+    "destination": "weekly/2028-08-21-documentation-guidelines-for-standardizing-public-bidding-terminology.html",
+    "title": "Documentation Guidelines for Standardizing Public Bidding Terminology",
+    "sha256": "4a73849e736f74423660a1215672b1484785fed399e510593c406c4611ee8737"
+  },
+  {
+    "week": 87,
+    "publish_at": "2028-08-28T08:58:00+03:00",
+    "source": "scheduled/week_087.html",
+    "destination": "weekly/2028-08-28-reference-note-building-blocks-and-responsibilities-in-medical-device-localisation.html",
+    "title": "Reference note: building blocks and responsibilities in medical device localisation",
+    "sha256": "8006e1707f697d817f9b974377183def49c7bd59e4f2494b66c9f61d01fa090c"
+  },
+  {
+    "week": 88,
+    "publish_at": "2028-09-04T08:22:00+03:00",
+    "source": "scheduled/week_088.html",
+    "destination": "weekly/2028-09-04-documentation-of-medical-sector-incorporation-models.html",
+    "title": "Documentation of Medical Sector Incorporation Models",
+    "sha256": "a6560a677ea7cb25da5898042fc06b2cd146529c61fa3fc0f63948e54656f17e"
+  },
+  {
+    "week": 89,
+    "publish_at": "2028-09-11T07:42:00+03:00",
+    "source": "scheduled/week_089.html",
+    "destination": "weekly/2028-09-11-reference-note-service-and-training-tenders-alongside-medical-device-supply.html",
+    "title": "Reference note: service and training tenders alongside medical device supply",
+    "sha256": "dc6e65bd4d9843ba6416b3887f22da212269f1198b75054a318757876b9df194"
+  },
+  {
+    "week": 90,
+    "publish_at": "2028-09-18T08:06:00+03:00",
+    "source": "scheduled/week_090.html",
+    "destination": "weekly/2028-09-18-documentation-of-life-sciences-co-development-frameworks-in-saudi-arabia.html",
+    "title": "Documentation of Life Sciences Co-Development Frameworks in Saudi Arabia",
+    "sha256": "433a096f61e391e462edd3095e1a051fdcc358da2e2f6fb6f0fbb12d1fba0f7b"
+  },
+  {
+    "week": 91,
+    "publish_at": "2028-09-25T07:04:00+03:00",
+    "source": "scheduled/week_091.html",
+    "destination": "weekly/2028-09-25-reference-note-home-healthcare-partnerships-with-hospitals-and-insurers.html",
+    "title": "Reference note: home healthcare partnerships with hospitals and insurers",
+    "sha256": "b8ef27413f6894df3a9d1d709270ba477a6b4de2cd88fd23cd2cd9f5b724b18d"
+  },
+  {
+    "week": 92,
+    "publish_at": "2028-10-02T07:28:00+03:00",
+    "source": "scheduled/week_092.html",
+    "destination": "weekly/2028-10-02-reference-note-mobilisation-of-staff-and-equipment-for-healthcare-facility-operations.html",
+    "title": "Reference note: mobilisation of staff and equipment for healthcare facility operations",
+    "sha256": "b08d00bb930e5a4a11cfd788309e8d2718445d6fb5fb0160a8dc4e7d02fdc22d"
+  },
+  {
+    "week": 93,
+    "publish_at": "2028-10-09T08:01:00+03:00",
+    "source": "scheduled/week_093.html",
+    "destination": "weekly/2028-10-09-reference-note-quality-systems-and-gmp-planning-for-a-medical-device-plant.html",
+    "title": "Reference note: quality systems and GMP planning for a medical device plant",
+    "sha256": "98eee03bfeab632d930e3617fa26580d43db5b998f5c8d6f65dff9a76c3de89b"
+  },
+  {
+    "week": 94,
+    "publish_at": "2028-10-16T07:24:00+03:00",
+    "source": "scheduled/week_094.html",
+    "destination": "weekly/2028-10-16-reference-note-import-documentation-and-product-release-for-medical-products.html",
+    "title": "Reference note: import documentation and product release for medical products",
+    "sha256": "decffc28a39ce843858b0f06e5662264d30230ae0fb0b9130e7ff674817a1352"
+  },
+  {
+    "week": 95,
+    "publish_at": "2028-10-23T08:48:00+03:00",
+    "source": "scheduled/week_095.html",
+    "destination": "weekly/2028-10-23-reference-note-converting-exhibition-introductions-into-distributor-and-partnership-discus.html",
+    "title": "Reference note: converting exhibition introductions into distributor and partnership discussions",
+    "sha256": "bc66cb4436db6b610956743fd73951925ac951246eb6abf429de5d66027ade2c"
+  },
+  {
+    "week": 96,
+    "publish_at": "2028-10-30T07:03:00+03:00",
+    "source": "scheduled/week_096.html",
+    "destination": "weekly/2028-10-30-reference-note-value-dossiers-for-procurement-and-listing-in-saudi-arabia.html",
+    "title": "Reference note: value dossiers for procurement and listing in Saudi Arabia",
+    "sha256": "eb7f156b57d27bcd811baf54bb73d2b20df89009b5b72641cabb99771face6c3"
+  },
+  {
+    "week": 97,
+    "publish_at": "2028-11-06T08:29:00+03:00",
+    "source": "scheduled/week_097.html",
+    "destination": "weekly/2028-11-06-reference-note-arabic-labelling-and-ifu-governance-within-an-sfda-registration-file.html",
+    "title": "Reference note: Arabic labelling and IFU governance within an SFDA registration file",
+    "sha256": "ae5a3eb4681e3d9f9657461cebba638fe414aede5e28177f7e33ce4d6adb6ff1"
+  },
+  {
+    "week": 98,
+    "publish_at": "2028-11-13T07:24:00+03:00",
+    "source": "scheduled/week_098.html",
+    "destination": "weekly/2028-11-13-reference-note-governance-evidence-and-kpi-routines-in-nupco-framework-agreement-execution.html",
+    "title": "Reference note: governance, evidence and KPI routines in NUPCO framework agreement execution",
+    "sha256": "94fb7327b3aa7f5a050261b1c20a4bcd7c21c3b83b83a42bc47318987d47c6ce"
+  },
+  {
+    "week": 99,
+    "publish_at": "2028-11-20T08:48:00+03:00",
+    "source": "scheduled/week_099.html",
+    "destination": "weekly/2028-11-20-reference-note-local-content-documentation-and-nupco-tenders.html",
+    "title": "Reference note: local content documentation and NUPCO tenders",
+    "sha256": "0a8cbc251f4845674d9d9c960e6469e439c800e1a07605fcbad687ac79fc249d"
+  },
+  {
+    "week": 100,
+    "publish_at": "2028-11-27T08:34:00+03:00",
+    "source": "scheduled/week_100.html",
+    "destination": "weekly/2028-11-27-reference-note-m-a-as-a-market-entry-route-in-saudi-healthcare.html",
+    "title": "Reference note: M&A as a market-entry route in Saudi healthcare",
+    "sha256": "f6203f8fdd9195a7647bc52b2d43944291b97f4d779c051eb38ae6511d69db75"
+  }
+]
