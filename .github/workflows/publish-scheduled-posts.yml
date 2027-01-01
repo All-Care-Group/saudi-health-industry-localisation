@@ -1,0 +1,55 @@
+name: Publish scheduled weekly posts
+
+on:
+  schedule:
+    # Mondays 04:00 through 06:00 UTC (07:00 through 09:00 Riyadh).
+    - cron: "0,15,30,45 4,5 * * 1"
+    - cron: "0 6 * * 1"
+    # Daily catch-up in case GitHub delays or drops a scheduled run.
+    - cron: "17 7 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-scheduled-weekly-posts
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: Copy due posts into the published site
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41882+github-actions[bot]@users.noreply.github.com"
+          git fetch --no-tags --depth=1 origin scheduled-posts
+          queue="$RUNNER_TEMP/scheduled-posts"
+          mkdir -p "$queue"
+          git archive FETCH_HEAD | tar -x -C "$queue"
+
+          for attempt in 1 2 3; do
+            python3 .github/scripts/publish_due.py "$queue" .
+            if [ -z "$(git status --porcelain)" ]; then
+              echo "Nothing to publish."
+              exit 0
+            fi
+            git add -- weekly
+            git commit -m "Publish due weekly articles"
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "Push failed (attempt $attempt); retrying from the latest main."
+            git fetch --no-tags --depth=1 origin main
+            git reset --hard origin/main
+          done
+          exit 1
